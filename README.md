@@ -1,24 +1,32 @@
 # Hi, I'm Mostafa Mahmoud
 
-I'm a backend developer based in Damietta, Egypt. I build APIs with Node.js, TypeScript, Express, and PostgreSQL. I love competitive programming, especially graph problems.
+Backend developer based in Damietta, Egypt, building reliable APIs with **Node.js, TypeScript, NestJS, Express, and PostgreSQL**. I focus on transactional integrity, concurrency safety, relational data modeling, and automated testing.
 
-[Portfolio](https://portfolio-green-coral.vercel.app/) · [Hire me on Upwork](https://www.upwork.com/freelancers/~0115d85b733f2975d5)
+[Portfolio](https://portfolio-green-coral.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~0115d85b733f2975d5) <!-- · [LinkedIn](your-url) · [Email](mailto:your@email.com) -->
+
+## Featured Backend Projects
+
+### [EventFlow](https://github.com/mostafamahmoud749/eventFlow) *(In Active Development)*
+Event ticketing and seat-reservation platform with a **NestJS, TypeScript, PostgreSQL, Prisma, and Zod** backend.
+- **Concurrency & deadlock safety:** Pessimistic row-level locking (`SELECT ... FOR UPDATE` on sorted seat IDs), `FOR SHARE` event locks, and PostgreSQL transaction advisory locks for per-user seat caps.
+- **Idempotent mutations:** Transactional `Idempotency-Key` engine with canonical SHA-256 request hashing (`422` on payload mismatch) and fenced lease takeover for crash recovery.
+- **Database & auth hardening:** SQL `CHECK` constraints for financial and seat-ownership invariants, JWT with atomic SHA-256 refresh token rotation, login timing-leak mitigation (dummy bcrypt compare to prevent email enumeration), and RBAC.
+- **Current status:** Auth, event discovery, seat maps, and organizer management are wired to the NestJS API locally; holds/checkout integration, Redis + BullMQ delayed hold expiry, Socket.IO updates, real-DB concurrency tests, and backend deployment are next.
+
+### [Zamazon](https://github.com/mostafamahmoud749/Zamazon)
+Full-stack e-commerce platform powered by an **Express, TypeScript, PostgreSQL, and Prisma** API ([Live Demo](https://zamazon-chi.vercel.app/)).
+- **Transactional checkout:** `Serializable` transactions with `P2034` retry handling, conditional atomic stock decrements, `Decimal` pricing math, and user-scoped idempotency keys.
+- **Security:** PostgreSQL-backed sessions (`connect-pg-simple`), Passport local & GitHub OAuth, synchronized CSRF protection, Helmet, global + per-route (login, upload) rate limiting, and signed direct Cloudinary uploads.
+- **Testing:** 15 Vitest + Supertest integration test suites against PostgreSQL (including concurrent duplicate-checkout, same-cart race, and double-cancel tests) plus k6 load-testing scripts.
+
+## Competitive Programming
+
+### [Codeforces Solutions](https://github.com/mostafamahmoud749/codeforces) <!-- · [Codeforces Profile](https://codeforces.com/profile/YOUR_HANDLE) -->
+Ongoing competitive programming practice in **Python and C++**, organized into `contests/` and `training/` with a focus on graph algorithms, dynamic programming, greedy problems, and data structures.
 
 ## Tech Stack
 
-**Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Passport.js](https://img.shields.io/badge/Passport.js-245B42?style=flat-square&logo=passport&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3068B7?style=flat-square&logo=zod&logoColor=white)
-
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-
-**Testing & tools**  
-![Vitest](https://img.shields.io/badge/Vitest-365314?style=flat-square&logo=vitest&logoColor=white) ![Supertest](https://img.shields.io/badge/Supertest-444444?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1675C1?style=flat-square&logo=docker&logoColor=white)
-
-## Projects
-
-**Zamazon** is an Amazon-inspired shopping app where you can browse products, save items to your cart, place orders, and leave reviews. I built the frontend with Next.js and designed the Express API and PostgreSQL database that power the app.
-
-[Live demo](https://zamazon-chi.vercel.app/) · [Source code](https://github.com/mostafamahmoud749/Zamazon)
-
-**Algorithm Visualizer** lets you pause a sorting or searching algorithm and step through it in either direction. I built it to make it easier to see what changes at each step. [Live demo](https://algorithm-visualizer-roan.vercel.app/) · [Source code](https://github.com/mostafamahmoud749/Algorithm_Visualizer)
+**Backend & Data:** Node.js · TypeScript · NestJS · Express · PostgreSQL · Prisma · Zod · Passport.js · REST APIs  
+**Testing & Tooling:** Vitest · Supertest · k6 · Docker · Git · ESLint / Oxlint  
+**Frontend (supporting):** React · Next.js · Tailwind CSS  
+**Problem Solving:** Python · C++
