@@ -2,7 +2,7 @@
 
 Backend developer based in Damietta, Egypt, building reliable APIs with **Node.js, TypeScript, NestJS, Express, and PostgreSQL**. I focus on transactional integrity, concurrency safety, relational data modeling, and automated testing.
 
-[Portfolio](https://portfolio-green-coral.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~0115d85b733f2975d5) <!-- · [LinkedIn](your-url) · [Email](mailto:your@email.com) -->
+[Portfolio](https://portfolio-green-coral.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~0115d85b733f2975d5)  · [LinkedIn](https://www.linkedin.com/in/mostafa-mahmoud-a54a9644a) · [Email](Mostafa.Mahmoud13357@gmail.com) 
 
 ## Featured Backend Projects
 
